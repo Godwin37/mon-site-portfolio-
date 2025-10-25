@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Godwin Nyakossi-Kodjo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">GNWORKS</div>
+    <nav>
+      <ul>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="projects.html">Projets</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn">Me contacter</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero reveal">
+    <h1>Bienvenue dans le portfolio de <span>Godwin</span></h1>
+    <p>Interactive Media Designer<br>
+       Je conçois des expériences modernes et efficaces.</p>
+    <a href="projects.html" class="btn">Voir mes projets</a>
+  </section>
+
+  <!-- Services / Features -->
+  <section class="features">
+    <div class="feature reveal left">
+      <h3>Développement Web</h3>
+      <p>Création de sites modernes, rapides et responsives.</p>
+    </div>
+    <div class="feature reveal">
+      <h3>Design UI/UX</h3>
+      <p>Interfaces intuitives et esthétiques pour vos projets.</p>
+    </div>
+    <div class="feature reveal right">
+      <h3>Branding</h3>
+      <p>Identité visuelle forte et cohérente pour vos besoins.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact reveal">
+    <h2>Me Contacter</h2>
+    <p>Intéressé par une collaboration ? Envoyez-moi un message !</p>
+    <a href="mailto:tonemail@mail.com" class="btn">Envoyer un email</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Godwin Nyakossi-Kodjo - Tous droits réservés.</p>
+  </footer>
+
+  <!-- Script Animation -->
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+    window.addEventListener("scroll", () => {
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = reveals[i].getBoundingClientRect().top;
+        const elementVisible = 150;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        } else {
+          reveals[i].classList.remove("active");
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
